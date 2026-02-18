@@ -1,0 +1,13 @@
+{
+  "name": "playwright-test-tasks",
+  "version": "1.0.0",
+  "description": "Playwright тесты для тестового задания",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
